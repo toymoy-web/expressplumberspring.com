@@ -10,7 +10,7 @@
 <link href="/assets/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/favicon.ico" rel="icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Plumber Shenandoah TX 77384 | Spring Express" property="og:title"/>
 <meta content="24/7 emergency plumber in Shenandoah, TX (77384, 77385). Small city, real 24/7 dispatch, and Clear pricing on every job. Call (281) 626-9205." property="og:description"/>
@@ -133,6 +133,18 @@
     }
   ]
 }</script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
+<style id="b10-card-geometry">[data-b10-gap-card]{box-sizing:border-box;max-inline-size:100%;margin-block:clamp(1rem,1.6vw,1.35rem)!important}[data-b10-gap-prev]{padding-block-end:clamp(.65rem,1.1vw,.925rem)!important;margin-block-end:0!important}[data-b10-gap-prev]>:last-child,[data-b10-gap-prev]>:last-child>.bodytext:last-child{margin-block-end:0!important}[data-b10-gap-end]{margin-block-end:0!important}[data-b10-gap-next]{padding-block-start:clamp(.65rem,1.1vw,.925rem)!important;margin-block-start:0!important}[data-b10-gap-next]>.marker:first-child{margin-block-start:0!important;margin-block-end:.45rem!important}[data-b10-gap-next]>h2:first-of-type{margin-block-start:0!important}[data-b10-fit-width]{inline-size:min(100%,var(--b10-card-width))!important;margin-inline:auto!important}</style>
+<style id="verified-mobile-menu-surface">@media(max-width:900px){nav.mainnav>.wrap.mobmenu{max-block-size:calc(100dvh - 260px);height:auto;overflow-y:auto;overscroll-behavior:contain;background:#fff;box-sizing:border-box;padding-block:0 14px;scrollbar-width:auto}nav.mainnav #mobile-menu .mobmenu-link{color:#1d2937;display:block;padding-block:9px}nav.mainnav #mobile-menu .mobmenu-label{color:#34475a}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -162,7 +174,7 @@
 <a class="navlink" href="/contact/">Contact</a>
 <a class="btn onyx small" href="tel:+12816269205">☎ Call Now</a>
 </div>
-<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="hamburger" id="mob-toggle" onclick="var m=document.getElementById('mobile-menu');var open=m.style.display==='block';m.style.display=open?'none':'block';this.setAttribute('aria-expanded',!open);document.documentElement.style.overflow=open?'':'hidden';">
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="hamburger" id="mob-toggle" onclick="var m=document.getElementById('mobile-menu');var open=m.style.display==='block';m.style.display=open?'none':'block';this.setAttribute('aria-expanded',!open);document.documentElement.style.overflow=open?'':'hidden';" data-b10-menu><span class="b10-menu-lines nav-menu-lines" aria-hidden="true"></span>
 
 </button>
 </div>
@@ -195,15 +207,17 @@
 <div class="spinewrap has-side"><div class="wrap twocol">
 <article>
 <!-- INTRO -->
-<div class="node">
+<div class="node" data-b10-gap-prev>
 <div class="marker">1</div>
 <h2>A Small City With a Notable History</h2>
-<div class="bodytext">
+<div class="bodytext" data-b10-gap-end>
 <p>Spring Express Plumbing dispatches to Shenandoah, a small incorporated city in Montgomery County with under 3,500 residents packed into under 2 square miles. Shenandoah is internationally known as the hometown of David Vetter, known as the "boy in the plastic bubble," and the city renamed Tamina School Road to David Memorial Drive in 1986 in his honor.</p><p>Like its immediate neighbors Oak Ridge North and The Woodlands, Shenandoah runs its own municipal water service separate from Spring's, and its housing stock is mostly built out from the 1970s onward.</p><p>Shenandoah sits just off I-45, close enough to The Woodlands that the two communities blend together in daily life even though they're governed separately, with Shenandoah's own city council and water system distinct from the Township next door.</p>
 </div>
 </div>
 <!-- EMERGENCY PREP CARD -->
-<div class="node">
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-b10-gap-card><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+12816269205">Call (281) 626-9205</a></section>
+<div class="node" data-b10-gap-next>
 <div class="marker">⚠</div>
 <h2>If You Have a Burst Pipe or Active Leak</h2>
 <div class="pricelist">
@@ -284,7 +298,7 @@
 <h3>Plumbing emergency in Shenandoah?</h3>
 <p>Call the 24/7 line. A real dispatcher sends a plumber to Shenandoah.</p>
 <a class="btn" href="tel:+12816269205">☎ Call (281) 626-9205</a>
-<ul class="sc-list"><li>Upfront flat pricing before work starts</li><li>Same-day service in most cases</li><li>Serving Spring, Harris County and Montgomery County</li></ul>
+<ul class="sc-list"><li>Upfront flat pricing before work starts</li><li>Ask dispatch about availability</li><li>Serving Spring, Harris County and Montgomery County</li></ul>
 <a class="sc-link" href="/burst-pipe-repair/">Burst pipe repair →</a>
 </aside>
 </div></div>
