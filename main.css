@@ -253,3 +253,10 @@ footer .social a:hover{background:var(--plat);border-color:var(--plat)}
 
 .node .resbox .res{background:linear-gradient(rgba(127,127,127,.06),rgba(127,127,127,.06)),#fff;position:relative;z-index:1}
 .node .resbox h2{position:relative;z-index:1}
+
+/* np- nano service pages: checklist lists inside bodytext */
+.bodytext ul.np-list{margin:0 0 14px 22px;list-style:disc}
+.bodytext ul.np-list li{margin-bottom:6px;font-size:16px;line-height:1.6}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
